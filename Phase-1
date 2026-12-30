@@ -1,0 +1,21 @@
+## Phase 1: Ubuntu Server VM
+**Setup:** Lenovo Yoga 7 2-in-1 14AKP10, 16 GB RAM, VirtualBox.
+VM: 2 GB RAM, 2 CPUs, 25 GB disk, NAT.
+
+**Steps:** Installed Ubuntu Server with OpenSSH, updated it,
+checked networking (ip a, ping) and checked SSH status.
+
+**Results:**
+- enp0s3 is UP, 10.0.2.15/24 (DHCP), MAC 08:00:27:16:21:c9
+- SSH is active and listening on port 22
+- (ping result)
+- (disk size from df -h /)
+
+**Problems and fixes:**
+- Thought the installer was frozen at the mirror screen; it was
+  waiting for me to select Done.
+- By default / got only about half the disk, so I (what you did).
+
+**What I learned:** (two or three sentences in your own words)
+
+**Screenshots:**
